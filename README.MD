@@ -1,0 +1,1 @@
+This is an inventory assistant I created for an assignment in class
